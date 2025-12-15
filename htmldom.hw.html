@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML DOM Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        button {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="title">HTML DOM Example</h1>
+
+    <p id="text">This text will change.</p>
+
+    <button onclick="changeText()">Change Text</button>
+    <button onclick="changeStyle()">Change Style</button>
+    <button onclick="addContent()">Add Content</button>
+
+    <div id="output"></div>
+
+    <script>
+        
+        function changeText() {
+            document.getElementById("text").innerHTML = "Text changed using DOM!";
+        }
+
+        function changeStyle() {
+            document.getElementById("title").style.color = "blue";
+            document.getElementById("title").style.fontSize = "32px";
+        }
+
+       
+        function addContent() {
+            document.getElementById("output").innerHTML += "<p>New paragraph added!</p>";
+        }
+    </script>
+
+</body>
+
+</html>
